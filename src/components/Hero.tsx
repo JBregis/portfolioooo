@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { Play } from 'lucide-react';
 import './Hero.css';
 
 const Hero: React.FC = () => {
