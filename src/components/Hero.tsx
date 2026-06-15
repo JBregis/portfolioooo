@@ -18,9 +18,6 @@ const Hero: React.FC = () => {
           </p>
           <div className="hero-btns">
             <a href="#portfolio" className="btn btn-primary">Voir mes travaux</a>
-            <button onClick={() => setShowVideo(true)} className="btn btn-outline">
-              <Play size={18} fill="currentColor" /> Showreel 2024
-            </button>
           </div>
         </div>
       </div>
